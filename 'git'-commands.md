@@ -1,6 +1,8 @@
 git remote add _upstream_ _url_
 
+
 git fetch -p (prune)
+
 
 git fetch _name_
 
