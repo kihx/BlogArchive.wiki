@@ -6,4 +6,4 @@ git fetch -p (prune)
 
 git fetch _name_ _remote_
 
-git rebase _remote_ _name_/_branch_
+git rebase _remote/branch_
