@@ -8,4 +8,4 @@ git fetch _remote_
 
 git rebase _remote/branch_
 
-git cherry-pic _commit_
+git cherry-pick _commit_
